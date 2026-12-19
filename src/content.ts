@@ -26,7 +26,7 @@ export const site = {
   },
 
   resumeUrl:
-    "https://drive.google.com/file/d/1KUSGfSMAV2B5dou21xg5Txh4KAU9e06D/view?usp=sharing",
+    "https://drive.google.com/file/d/1oA05wRHMAqRq7_mKYfmGIOVEdFBzbJgY/view?usp=drive_link",
 
   twitterHandle: TWITTER_HANDLE,
 
