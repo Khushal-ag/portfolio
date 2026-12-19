@@ -3,15 +3,15 @@ import type { TechKey } from "@/lib/tech";
 const TWITTER_HANDLE = "starkhush5";
 
 export const site = {
-  name: "Khushal Agarwal | Full-Stack Developer",
+  name: "Khushal Agarwal | Full-Stack Software Engineer",
   url: "https://www.khushalagarwal.dev",
   /** Bump when page content changes; feeds sitemap lastmod and JSON-LD dateModified. */
-  lastUpdated: "2026-10-27",
+  lastUpdated: "2026-12-19",
 
   author: {
     name: "Khushal Agarwal",
-    title: "Full-Stack Developer",
-    subtitle: "TypeScript · Go · AI · Web3",
+    title: "Full-Stack Software Engineer",
+    subtitle: "TypeScript · Go · Search · AI",
     location: "Pune, Maharashtra",
     phone: "+91 9557429766",
     avatar: "/images/profile/github-profile.png",
@@ -34,6 +34,7 @@ export const site = {
     "Khushal Agarwal",
     "Kushal Agarwal",
     "Khushal Agrawal",
+    "Full-Stack Software Engineer",
     "Full-Stack Developer",
     "full-stack developer Pune",
     "developer portfolio",
@@ -51,13 +52,13 @@ export const site = {
 
 export const seo = {
   metaDescription:
-    "Portfolio of Khushal Agarwal, a full-stack developer in Pune, India working with TypeScript, Go, AI and Web3. Open to full-time, contract and freelance work.",
+    "Portfolio of Khushal Agarwal, a full-stack software engineer in Pune, India working on search, real-time systems and AI. Open to full-time, contract and freelance work.",
 
   homeMetaDescription:
-    "Full-stack developer in Pune, India building AI, Web3 and SaaS products with React, Next.js, Node.js and Go. Open to full-time, contract and freelance work.",
+    "Full-stack software engineer in Pune, India building enterprise, SaaS and AI products with React, Node.js and Go. Open to full-time, contract and freelance work.",
 
   profileMetaDescription:
-    "Khushal Agarwal, full-stack developer and software engineer in Pune, India. Work at Kreedalabs, MixR, Hench Solutions and Vyloo, plus tech stack and education.",
+    "Khushal Agarwal, full-stack software engineer and developer in Pune, India. Work at Kreeda Labs, MixR, Hench Solutions and Vyloo, plus tech stack and education.",
 } as const;
 
 export const personAlternateNames = [
@@ -70,18 +71,18 @@ export const personAlternateNames = [
 export const hero = {
   status: "Open to full-time, contract and freelance work",
   blurb:
-    "I build AI, Web3 and SaaS products for web and mobile, with React, Node.js, Go and .NET.",
+    "I build enterprise, SaaS and AI products, focused on search and real-time systems, with React, Node.js and Go.",
 };
 
 export const summary = {
   paragraphs: [
-    "I'm a full-stack developer with 3+ years of experience shipping production software for startups across AI, Web3 and SaaS. I work end to end: React, Next.js and React Native on the front, Node.js, Go and .NET on the back, and smart contracts and LLM integrations wherever a product needs them.",
+    "I'm a full-stack software engineer with 3+ years of experience shipping enterprise platforms, SaaS and AI products, with a focus on search and real-time systems. I work end to end: React, Next.js and React Native on the front, Node.js, Go and .NET on the back, and smart contracts and LLM integrations wherever a product needs them.",
     "I'm open to full-time roles, contracts and freelance projects, onsite in India or remote worldwide. If you have something interesting to build, I'd like to hear about it.",
   ],
   facts: [
     { label: "Based in", value: "Pune, India" },
-    { label: "Right now", value: "Full-time at Kreedalabs" },
-    { label: "Focus", value: "AI, Web3 and SaaS products" },
+    { label: "Right now", value: "Software Engineer III at Kreeda Labs" },
+    { label: "Focus", value: "Search, real-time systems and AI products" },
     {
       label: "Open to",
       value: "Full-time roles, contracts and freelance projects",
@@ -109,7 +110,7 @@ export const skillGroups = [
       "Microservices",
       "Serverless",
       "Docker",
-      "AWS (S3, SQS, Lambda, Cognito)",
+      "AWS (EC2, ECS, S3, SQS, Lambda, CloudFront, Cognito)",
       "CI/CD (GitHub Actions)",
       "Firebase",
     ],
@@ -123,6 +124,7 @@ export const skillGroups = [
       "Expo",
       "Redux Toolkit",
       "TanStack Query",
+      "Zustand",
       "Tailwind CSS",
       "ShadCN UI",
       "Vite",
@@ -133,6 +135,7 @@ export const skillGroups = [
     label: "Databases & DevOps",
     items: [
       "PostgreSQL",
+      "pgvector",
       "MongoDB",
       "Redis",
       "MySQL",
@@ -140,6 +143,7 @@ export const skillGroups = [
       "Prisma",
       "Drizzle ORM",
       "Git",
+      "Linux",
     ],
   },
   {
@@ -150,6 +154,9 @@ export const skillGroups = [
       "OpenAI API",
       "HuggingFace",
       "Multimodal AI search",
+      "Yjs",
+      "Hocuspocus",
+      "TipTap",
       "Solidity",
       "EVM",
       "Solana (Anchor)",
@@ -191,8 +198,8 @@ export type WorkExperience = {
 export const workExperience: WorkExperience[] = [
   {
     id: 1,
-    company: "Kreedalabs",
-    role: "Full Stack Developer",
+    company: "Kreeda Labs",
+    role: "Software Engineer III",
     type: "Full-time",
     location: "Pune",
     period: "Aug 2024 - Present",
@@ -200,16 +207,32 @@ export const workExperience: WorkExperience[] = [
       "Owning features end to end on AI, Web3 and mobile products, from API and data design to production releases.",
     bullets: [
       {
-        lead: "AI image search",
-        text: "Shipped a multimodal AI search and analytics platform for an enterprise fashion client, so teams can find catalog items from images and keywords. Built the React UI, the Express and PostgreSQL API, AI matching and secure S3 delivery.",
+        lead: "AI material search",
+        text: "Delivered a digital material library for a global luxury fashion enterprise, combining PostgreSQL full-text search, pgvector and AI query-intent parsing for text and image search, with configurable relevance ranking and faceted filters.",
       },
       {
-        lead: "Generative AI tooling",
-        text: "Built features for a generative-AI collection builder, including multi-select workflows and range-plan validation, and added per-build AI usage and cost tracking so spend stays visible.",
+        lead: "Search quality",
+        text: "Built a regression evaluation workflow covering about 500 trial queries, with automated retrieval, grading and reporting to check ranking changes against real design-team searches.",
       },
       {
-        lead: "Syncora",
+        lead: "Generative design",
+        text: "Owned a multi-stage collection builder from moodboards to design sheets: React UI, session APIs, credit-gated AI generation, per-build cost tracking and async SVG vectorization.",
+      },
+      {
+        lead: "Collaboration",
+        text: "Built collaborative editing and document versioning with Yjs, Hocuspocus and TipTap, using Redis Streams to buffer updates and S3 for snapshots and version history.",
+      },
+      {
+        lead: "AI marketplace",
         text: "Delivered core parts of an AI data marketplace: real-time job updates over WebSockets, dataset quality scoring, Stripe subscriptions with automated credit recharge and HuggingFace fine-tuning workflows.",
+      },
+      {
+        lead: "Infrastructure",
+        text: "Set up separate production and development environments with Docker, AWS EC2, Amplify and GitHub Actions, added health checks and hardened Redis failure handling.",
+      },
+      {
+        lead: "Ownership",
+        text: "Contribute to architecture decisions, estimates, client discussions, code reviews, mentoring and production releases.",
       },
       {
         lead: "On-chain",
@@ -226,6 +249,10 @@ export const workExperience: WorkExperience[] = [
       "typescript",
       "nodejs",
       "postgresql",
+      "redis",
+      "aws",
+      "docker",
+      "reactquery",
       "mongodb",
       "openai",
       "huggingface",
@@ -320,7 +347,7 @@ export const workExperience: WorkExperience[] = [
     bullets: [
       {
         lead: "BillBook",
-        text: "Built a multi-tenant billing and invoicing SaaS for Indian businesses, with GST reports, inventory tracking and PDF exports on Next.js, Express and PostgreSQL.",
+        text: "Built a multi-tenant billing and invoicing SaaS for Indian businesses, with GST reports, inventory tracking and PDF exports on Next.js, Express and PostgreSQL, then extended it into white-label commerce with Razorpay. Fixed concurrent invoice numbering with database locks and tested tenant isolation and payment replay protection.",
       },
       {
         lead: "IAM and IAMS",
@@ -398,8 +425,8 @@ export const achievements = [
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Skills", link: "#skills" },
-  { name: "Experience", link: "#experience" },
   { name: "Projects", link: "#projects" },
+  { name: "Experience", link: "#experience" },
   { name: "Testimonials", link: "#testimonials" },
   { name: "Achievements", link: "#achievements" },
   { name: "Contact", link: "#contact" },
@@ -508,13 +535,14 @@ export const projects: PortfolioProject[] = [
     kind: "Billing SaaS",
     role: "Full-stack developer, freelance for Hench Solutions",
     highlights: [
-      "Finalized GST invoices are immutable, so the paper trail stays auditable.",
+      "CGST, SGST and IGST on every bill; finalized invoices are immutable, so the paper trail stays auditable.",
+      "Batch-wise stock: purchases create batches, sales draw them down and low-stock alerts say what to reorder.",
       "Append-only ledgers for parties, payments, receipts, credit notes and stock.",
-      "GST and report CSV exports.",
-      "OTP login, JWT, audit logs and OpenAPI docs on an Express, PostgreSQL and Drizzle API.",
+      "Invoice, credit note, receivables and payables registers, with GST reports and CSV exports.",
+      "OTP sign-up, role permissions, audit logs and OpenAPI docs on an Express, PostgreSQL and Drizzle API.",
     ],
-    summary: "GST billing, inventory and ledgers for Indian businesses.",
-    des: "Built for businesses that need an auditable paper trail. Teams draft and finalize GST invoices (finalized ones are immutable), track parties, payments, credit notes and stock in append-only ledgers, and export GST and report CSVs. I built the Express, PostgreSQL and Drizzle API and the Next.js app, with OTP login, JWT, audit logs and OpenAPI docs.",
+    summary: "GST billing, batch-wise stock and ledgers for Indian businesses.",
+    des: "Built for businesses that need an auditable paper trail. Teams draft and finalize GST invoices (finalized ones are immutable), track parties, payments, credit notes and batch-wise stock in append-only ledgers, and export registers and GST reports as CSV. I built the Express, PostgreSQL and Drizzle API and the Next.js app, with OTP sign-up, role permissions, audit logs and OpenAPI docs.",
     img: "/images/projects/billbook.jpg",
     tech: ["nextjs", "typescript", "express", "postgresql", "drizzle", "aws"],
     siteLink: "https://billbook.khushalagarwal.dev",
@@ -611,7 +639,7 @@ export const projects: PortfolioProject[] = [
 export const testimonials = [
   {
     quote:
-      "Had the chance to work closely with Khushal Agarwal while building Vyloo, and I can confidently say he’s been a key part of shaping our product experience. Khushal worked on the front end of our in-house ERP, website, and admin portal and did a solid job translating real operational chaos into clean, intuitive systems. In a startup like ours where things change fast, that kind of clarity in execution really matters. What stood out was his ownership. He didn’t just “build what was asked,” he understood the use case, questioned things when needed, and improved flows wherever possible. The end result was smoother internal operations and a much more usable system for the team. He’s reliable, detail-oriented, and works well in fast-moving environments. Happy to recommend him…",
+      "Had the chance to work closely with Khushal Agarwal while building Vyloo, and I can confidently say he’s been a key part of shaping our product experience. Khushal worked on the front end of our in-house ERP, website, and admin portal and did a solid job translating real operational chaos into clean, intuitive systems. In a startup like ours where things change fast, that kind of clarity in execution really matters. What stood out was his ownership. He didn’t just “build what was asked,” he understood the use case, questioned things when needed, and improved flows wherever possible. The end result was smoother internal operations and a much more usable system for the team. He’s reliable, detail-oriented, and works well in fast-moving environments.",
     name: "Animesh Mani Tripathi",
     title: "Co-Founder, Vyloo",
   },

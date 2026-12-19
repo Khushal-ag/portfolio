@@ -6,7 +6,9 @@ import {
   FaDatabase,
   FaFilePdf,
   FaMagnifyingGlass,
+  FaPenNib,
   FaPlug,
+  FaUsers,
   FaWallet,
 } from "react-icons/fa6";
 import { RiOpenaiFill } from "react-icons/ri";
@@ -30,6 +32,7 @@ import {
   SiIpfs,
   SiJavascript,
   SiLanggraph,
+  SiLinux,
   SiMongodb,
   SiMysql,
   SiNestjs,
@@ -88,7 +91,7 @@ const brands: Record<string, Brand> = {
   Microservices: { Icon: FaCubes },
   Serverless: { Icon: FaBolt, light: "#e68a00", dark: "#ff9900" },
   Docker: { Icon: SiDocker, light: "#2496ed" },
-  "AWS (S3, SQS, Lambda, Cognito)": {
+  "AWS (EC2, ECS, S3, SQS, Lambda, CloudFront, Cognito)": {
     Icon: FaAws,
     light: "#e68a00",
     dark: "#ff9900",
@@ -115,6 +118,12 @@ const brands: Record<string, Brand> = {
   Prisma: { Icon: SiPrisma },
   "Drizzle ORM": { Icon: SiDrizzle, light: "#84a800", dark: "#c5f74f" },
   Git: { Icon: SiGit, light: "#f05032" },
+  Linux: { Icon: SiLinux },
+  pgvector: { Icon: SiPostgresql, light: "#4169e1", dark: "#6b8ef5" },
+  Zustand: { Icon: FaCubes },
+  Yjs: { Icon: FaUsers },
+  Hocuspocus: { Icon: FaPlug },
+  TipTap: { Icon: FaPenNib },
 
   LangGraph: { Icon: SiLanggraph },
   "Vercel AI SDK": { Icon: SiVercel },

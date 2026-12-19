@@ -4,7 +4,6 @@ import Link from "next/link";
 
 import { motion } from "motion/react";
 
-import ScrollText from "@/components/ScrollText";
 import { Section, SectionHeading } from "@/components/Section";
 import Spotlight from "@/components/Spotlight";
 import TrafficLights from "@/components/TrafficLights";
@@ -19,10 +18,9 @@ export default function Summary() {
       <SectionHeading eyebrow="about">About me</SectionHeading>
       <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-14">
         <motion.div variants={fadeUp} className="space-y-6 lg:col-span-7">
-          <ScrollText
-            text={lead}
-            className="text-lg leading-relaxed text-text sm:text-xl md:text-2xl md:leading-relaxed"
-          />
+          <p className="text-lg leading-relaxed text-text sm:text-xl md:text-2xl md:leading-relaxed">
+            {lead}
+          </p>
           {rest.map((paragraph) => (
             <p
               key={paragraph}

@@ -12,6 +12,7 @@ const eslintConfig = defineConfig([
     "build/**",
     "dist/**",
     "node_modules/**",
+    ".claude/**",
     "next-env.d.ts",
     "eslint.config.mjs",
     ".env",

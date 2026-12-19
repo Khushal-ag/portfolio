@@ -13,6 +13,8 @@ import { workExperience } from "@/content";
 import { fadeUp, stagger } from "@/lib/motion";
 import { techStack } from "@/lib/tech";
 
+const VISIBLE_BULLETS = 4;
+
 function TimelineDot({ reached }: { reached: boolean }) {
   return (
     <span
@@ -34,6 +36,8 @@ function Job({
   defaultOpen: boolean;
 }) {
   const [open, setOpen] = useState(defaultOpen);
+  const [showAll, setShowAll] = useState(false);
+  const extra = job.bullets.length - VISIBLE_BULLETS;
   const ref = useRef<HTMLElement>(null);
   const reached = useInView(ref, { margin: "-35% 0px -35% 0px", once: true });
 
@@ -101,11 +105,13 @@ function Job({
             id={`job-${job.id}-details`}
             className={open ? "block" : "hidden sm:block"}
           >
-            <ul className="mt-6 space-y-4">
-              {job.bullets.map((bullet) => (
+            <ul id={`job-${job.id}-bullets`} className="mt-6 space-y-4">
+              {job.bullets.map((bullet, i) => (
                 <li
                   key={bullet.lead}
-                  className="grid gap-1 sm:grid-cols-[9.5rem_1fr] sm:gap-5"
+                  className={`gap-1 sm:grid-cols-[9.5rem_1fr] sm:gap-5 ${
+                    showAll || i < VISIBLE_BULLETS ? "grid" : "hidden"
+                  }`}
                 >
                   <span className="font-editor pt-0.5 text-xs text-accent">
                     {bullet.lead}
@@ -116,6 +122,18 @@ function Job({
                 </li>
               ))}
             </ul>
+
+            {extra > 0 && (
+              <button
+                type="button"
+                aria-expanded={showAll}
+                aria-controls={`job-${job.id}-bullets`}
+                onClick={() => setShowAll((s) => !s)}
+                className="link-accent font-editor mt-3 inline-flex min-h-11 cursor-pointer items-center text-xs"
+              >
+                {showAll ? "Show less" : `Show ${extra} more`}
+              </button>
+            )}
 
             <ul
               className="mt-7 flex flex-wrap gap-2 border-t border-border pt-5"

@@ -4,7 +4,7 @@
 
 # Khushal Agarwal
 
-**Full-Stack Developer**
+**Full-Stack Software Engineer**
 
 `TypeScript` · `Go` · `AI` · `Web3`
 
@@ -28,27 +28,31 @@ Pune, Maharashtra · **starkhush5@gmail.com** · **+91 9557429766**
 
 ## About
 
-Full-stack developer with **3+ years** building web and mobile products across **AI**, **Web3**, and **SaaS**. Comfortable across the stack — from React, Next.js and React Native frontends to Node.js, Go and .NET backends, smart contracts and LLM integrations — shipping production systems for startups.
+Full-stack software engineer with **3+ years** building **enterprise**, **SaaS** and **AI** products, focused on search and real-time systems. Comfortable across the stack — React, Next.js and React Native frontends, Node.js, Go and .NET backends, smart contracts and LLM integrations — from system design to production.
 
 ---
 
 ## Experience
 
-| Role                     | Company         | Type      | Location | Period              |
-| :----------------------- | :-------------- | :-------- | :------- | :------------------ |
-| **Full Stack Developer** | Kreedalabs      | Full-time | Pune     | Aug 2024 – Present  |
-| **Full Stack Developer** | MixR            | Full-time | Remote   | Mar 2024 – Aug 2024 |
-| **Backend Engineer**     | Humanyse AI     | Freelance | Remote   | -                   |
-| **Full Stack Developer** | Hench Solutions | Freelance | Remote   | -                   |
-| **Full Stack Developer** | Vyloo           | Freelance | Remote   | -                   |
+| Role                      | Company         | Type      | Location | Period              |
+| :------------------------ | :-------------- | :-------- | :------- | :------------------ |
+| **Software Engineer III** | Kreeda Labs     | Full-time | Pune     | Aug 2024 – Present  |
+| **Full Stack Developer**  | MixR            | Full-time | Remote   | Mar 2024 – Aug 2024 |
+| **Backend Engineer**      | Humanyse AI     | Freelance | Remote   | -                   |
+| **Full Stack Developer**  | Hench Solutions | Freelance | Remote   | -                   |
+| **Full Stack Developer**  | Vyloo           | Freelance | Remote   | -                   |
 
-### Kreedalabs · Full Stack Developer (Full-time)
+### Kreeda Labs · Software Engineer III (Full-time)
 
 Owning features end to end on AI, Web3 and mobile products, from API and data design to production releases.
 
-- **AI image search:** Shipped a multimodal AI search and analytics platform for an enterprise fashion client, so teams can find catalog items from images and keywords. Built the React UI, the Express and PostgreSQL API, AI matching and secure S3 delivery.
-- **Generative AI tooling:** Built features for a generative-AI collection builder, including multi-select workflows and range-plan validation, and added per-build AI usage and cost tracking so spend stays visible.
-- **Syncora:** Delivered core parts of an AI data marketplace: real-time job updates over WebSockets, dataset quality scoring, Stripe subscriptions with automated credit recharge and HuggingFace fine-tuning workflows.
+- **AI material search:** Delivered a digital material library for a global luxury fashion enterprise, combining PostgreSQL full-text search, pgvector and AI query-intent parsing for text and image search, with configurable relevance ranking and faceted filters.
+- **Search quality:** Built a regression evaluation workflow covering about 500 trial queries, with automated retrieval, grading and reporting to check ranking changes against real design-team searches.
+- **Generative design:** Owned a multi-stage collection builder from moodboards to design sheets: React UI, session APIs, credit-gated AI generation, per-build cost tracking and async SVG vectorization.
+- **Collaboration:** Built collaborative editing and document versioning with Yjs, Hocuspocus and TipTap, using Redis Streams to buffer updates and S3 for snapshots and version history.
+- **AI marketplace:** Delivered core parts of an AI data marketplace: real-time job updates over WebSockets, dataset quality scoring, Stripe subscriptions with automated credit recharge and HuggingFace fine-tuning workflows.
+- **Infrastructure:** Set up separate production and development environments with Docker, AWS EC2, Amplify and GitHub Actions, added health checks and hardened Redis failure handling.
+- **Ownership:** Contribute to architecture decisions, estimates, client discussions, code reviews, mentoring and production releases.
 - **On-chain:** Designed and shipped smart contracts (upgradeable Solidity on Base and a Solana Anchor program) for contribution records and token rewards, plus a Rust service that streams chain events without overloading RPC nodes.
 - **Mobile:** Built React Native wallet features, including transactions and refunds, for a social creator app.
 
@@ -76,7 +80,7 @@ Built the PDF rendering service behind an AI interviewing platform, turning stru
 
 Freelance engineer taking client products from idea to production across billing, insurance, coaching and retail: API design, web, mobile and deployment.
 
-- **BillBook:** Built a multi-tenant billing and invoicing SaaS for Indian businesses, with GST reports, inventory tracking and PDF exports on Next.js, Express and PostgreSQL.
+- **BillBook:** Built a multi-tenant billing and invoicing SaaS for Indian businesses, with GST reports, inventory tracking and PDF exports on Next.js, Express and PostgreSQL, then extended it into white-label commerce with Razorpay. Fixed concurrent invoice numbering with database locks and tested tenant isolation and payment replay protection.
 - **IAM and IAMS:** Created shared authentication, roles and policies used across service modules, and an ASP.NET Core broker and insurer app with KYC uploads, OTP and premium-reminder emails, deployed through CI/CD to AWS ECR and EC2.
 - **Mera Coach:** Shipped an Expo mobile app (EAS builds) and a Next.js website for health coaches, both on one .NET API.
 - **Abvela:** Launched a fashion storefront with Razorpay checkout on an Express and PostgreSQL API, so the label can sell online.
@@ -100,7 +104,7 @@ Built the full stack behind an online pharmacy, from customer ordering to mercha
 | **Mera Coach**      | Run a coaching practice from your phone: clients, leads, assessments and plans.      | Expo, React, Next.js, TypeScript                  | [Live](https://www.mera-coach.com/)                                                                         |
 | **Abvela By Kiara** | A fashion label's online store, from catalog to Razorpay checkout.                   | Next.js, TypeScript, Tailwind CSS, Express        | [Live](https://www.abvelabykiara.com/)                                                                      |
 | **Vyloo**           | An online pharmacy: ordering, merchant fulfilment and admin, as five connected apps. | Next.js, Hono, MongoDB, Redis                     | [Live](https://www.vyloo.in/)                                                                               |
-| **BillBook**        | GST billing, inventory and ledgers for Indian businesses.                            | Next.js, TypeScript, Express, PostgreSQL          | [Live](https://billbook.khushalagarwal.dev)                                                                 |
+| **BillBook**        | GST billing, batch-wise stock and ledgers for Indian businesses.                     | Next.js, TypeScript, Express, PostgreSQL          | [Live](https://billbook.khushalagarwal.dev)                                                                 |
 | **Capsule Cloud**   | Pharmacy inventory ERP with batch and expiry tracking.                               | Next.js, TypeScript, Tailwind CSS, TanStack Query | [Live](https://capsule.vyloo.in/signin)                                                                     |
 | **MixR**            | An AI agent that finds and buys products across stores.                              | Next.js, TypeScript, Go, PostgreSQL               | -                                                                                                           |
 | **GitControl**      | Learn Git by doing: real commands and a live commit graph.                           | Next.js, React, TypeScript, Tailwind CSS          | [Live](https://git-control.khushalagarwal.dev/) · [Code](https://github.com/Khushal-ag/git-control)         |

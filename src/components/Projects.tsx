@@ -43,7 +43,7 @@ function ProjectDetails({ project }: { project: PortfolioProject }) {
           {project.title}
         </Link>
       </h3>
-      <p className="mt-4 text-[0.9375rem] leading-relaxed text-text-muted sm:text-base">
+      <p className="mt-4 line-clamp-3 text-[0.9375rem] leading-relaxed text-text-muted sm:text-base">
         {project.des}
       </p>
 
@@ -203,7 +203,7 @@ export default function Projects() {
         <div className="hidden lg:sticky lg:top-28 lg:block" aria-live="polite">
           <Spotlight className="rounded-2xl border border-border bg-bg-panel">
             <div className="p-4 sm:p-5">
-              <div className="relative aspect-16/10 overflow-hidden rounded-xl border border-border bg-bg-elevated">
+              <div className="relative h-[min(34vh,26rem)] overflow-hidden rounded-xl border border-border bg-bg-elevated">
                 <AnimatePresence initial={false} mode="popLayout">
                   <motion.div
                     key={project.id}

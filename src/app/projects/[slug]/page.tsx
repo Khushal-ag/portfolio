@@ -29,8 +29,14 @@ export async function generateMetadata({
 
   return pageMetadata({
     title: `${project.title}: ${project.kind} | ${site.author.name}`,
-    description: `${project.summary} Built by ${site.author.name}, full-stack developer in ${site.author.location}, India.`,
+    description: `${project.summary} Built by ${site.author.name}, full-stack software engineer in Pune, India.`,
     path: `/projects/${project.slug}`,
+    image: {
+      url: project.img,
+      width: 1920,
+      height: 1200,
+      alt: `Screenshot of ${project.title}`,
+    },
     keywords: [
       project.title,
       project.kind,

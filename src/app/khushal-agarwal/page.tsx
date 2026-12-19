@@ -11,7 +11,7 @@ import { buildProfilePageJsonLd } from "@/lib/json-ld";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: `${site.author.name} | Full-Stack Developer & Software Engineer`,
+  title: `${site.author.name} | Full-Stack Software Engineer`,
   description: seo.profileMetaDescription,
   path: "/khushal-agarwal",
   keywords: [...site.keywords, "software engineer", "India", "Pune"],
@@ -60,16 +60,17 @@ export default function KhushalAgarwalPage() {
           <div className="space-y-4 text-lg leading-relaxed text-text-muted">
             <p>
               <strong className="text-text">Khushal Agarwal</strong> is a
-              full-stack developer with 3+ years of experience building web and
-              mobile products across AI, Web3, and SaaS. This is his official
-              developer portfolio and engineer profile.
+              full-stack software engineer with 3+ years of experience building
+              enterprise, SaaS and AI products, with a focus on search and
+              real-time systems. This is his official developer portfolio and
+              engineer profile.
             </p>
             <p>
-              The portfolio highlights work at Kreedalabs (AI search,
-              generative-AI tools, Syncora), MixR, and freelance client projects
-              for Hench Solutions (BillBook, IAMS, Mera Coach, Abvela) and
-              Vyloo, spanning AI platforms, social commerce and agents, billing
-              and insurance tools, and pharmacy operations.
+              The portfolio highlights work at Kreeda Labs (AI search,
+              generative-AI tools, an AI data marketplace), MixR, and freelance
+              client projects for Hench Solutions (BillBook, IAMS, Mera Coach,
+              Abvela) and Vyloo, spanning AI platforms, social commerce and
+              agents, billing and insurance tools, and pharmacy operations.
             </p>
           </div>
         </section>

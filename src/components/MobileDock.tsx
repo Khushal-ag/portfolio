@@ -17,8 +17,8 @@ import { navItems } from "@/content";
 const dockItems = [
   { label: "Home", link: "", Icon: FaHouse },
   { label: "About", link: "#about", Icon: FaUser },
-  { label: "Work", link: "#experience", Icon: FaBriefcase },
   { label: "Projects", link: "#projects", Icon: FaFolderOpen },
+  { label: "Work", link: "#experience", Icon: FaBriefcase },
   { label: "Contact", link: "#contact", Icon: FaEnvelope },
 ] as const;
 

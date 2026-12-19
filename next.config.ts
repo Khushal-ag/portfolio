@@ -55,6 +55,7 @@ const nextConfig: NextConfig = {
   reactCompiler: true,
   experimental: {
     turbopackRustReactCompiler: true,
+    agentUpgrade: "security",
   },
   async headers() {
     return [

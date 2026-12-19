@@ -17,7 +17,7 @@ import { pageMetadata } from "@/lib/seo";
 import { getCurrentYear } from "@/lib/year";
 
 export const metadata: Metadata = pageMetadata({
-  title: `${site.author.name} | Full-Stack Developer in Pune, India`,
+  title: `${site.author.name} | Full-Stack Software Engineer in Pune, India`,
   description: seo.homeMetaDescription,
   path: "/",
   keywords: site.keywords,
@@ -33,8 +33,8 @@ export default async function Home() {
         <MarqueeStrip />
         <Summary />
         <Skills />
-        <Experience />
         <Projects />
+        <Experience />
         <Testimonials />
         <Achievements />
         <Footer year={year} />

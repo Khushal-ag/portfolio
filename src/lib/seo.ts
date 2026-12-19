@@ -8,6 +8,8 @@ type PageSeoInput = {
   path: string;
   keywords?: readonly string[];
   profile?: boolean;
+  /** Social preview; omit where an `opengraph-image` file covers the route. */
+  image?: { url: string; width: number; height: number; alt: string };
 };
 
 /**
@@ -20,6 +22,7 @@ export function pageMetadata({
   path,
   keywords,
   profile = false,
+  image,
 }: PageSeoInput): Metadata {
   return {
     title: { absolute: title },
@@ -41,6 +44,7 @@ export function pageMetadata({
       url: path,
       title,
       description,
+      ...(image && { images: [image] }),
     },
     twitter: {
       card: "summary_large_image",
@@ -48,6 +52,7 @@ export function pageMetadata({
       description,
       creator: `@${site.twitterHandle}`,
       site: `@${site.twitterHandle}`,
+      ...(image && { images: [image] }),
     },
   };
 }
