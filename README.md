@@ -28,7 +28,7 @@ Pune, Maharashtra · **starkhush5@gmail.com** · **+91 9557429766**
 
 ## About
 
-Full-stack software engineer with **3+ years** building **enterprise**, **SaaS** and **AI** products, focused on search and real-time systems. Comfortable across the stack — React, Next.js and React Native frontends, Node.js, Go and .NET backends, smart contracts and LLM integrations — from system design to production.
+Full-stack software engineer with **3+ years** building **enterprise**, **SaaS**, **AI** and mobile products. Comfortable across the stack — React, Next.js and React Native frontends, Node.js, Go and .NET backends, smart contracts and LLM integrations — from system design to production.
 
 ---
 
@@ -46,9 +46,8 @@ Full-stack software engineer with **3+ years** building **enterprise**, **SaaS**
 
 Owning features end to end on AI, Web3 and mobile products, from API and data design to production releases.
 
-- **AI material search:** Delivered a digital material library for a global luxury fashion enterprise, combining PostgreSQL full-text search, pgvector and AI query-intent parsing for text and image search, with configurable relevance ranking and faceted filters.
-- **Search quality:** Built a regression evaluation workflow covering about 500 trial queries, with automated retrieval, grading and reporting to check ranking changes against real design-team searches.
 - **Generative design:** Owned a multi-stage collection builder from moodboards to design sheets: React UI, session APIs, credit-gated AI generation, per-build cost tracking and async SVG vectorization.
+- **AI material library:** Delivered a digital material library for a global luxury fashion enterprise, where design teams find materials by text or image. Built with PostgreSQL, pgvector and AI query parsing, and tested with about 500 trial queries.
 - **Collaboration:** Built collaborative editing and document versioning with Yjs, Hocuspocus and TipTap, using Redis Streams to buffer updates and S3 for snapshots and version history.
 - **AI marketplace:** Delivered core parts of an AI data marketplace: real-time job updates over WebSockets, dataset quality scoring, Stripe subscriptions with automated credit recharge and HuggingFace fine-tuning workflows.
 - **Infrastructure:** Set up separate production and development environments with Docker, AWS EC2, Amplify and GitHub Actions, added health checks and hardened Redis failure handling.
@@ -60,10 +59,9 @@ Owning features end to end on AI, Web3 and mobile products, from API and data de
 
 Backend and AI engineer on a community-first shopping marketplace, shipping the Go services and an agent that finds and buys products for users.
 
-- **Go backend:** Built the Go services on PostgreSQL, Redis and GraphQL behind search, catalog sync and order flows.
 - **AI shopping agent:** Built an agent on the Vercel AI SDK and OpenAI that finds products across stores and completes the purchase, and reshaped the APIs so the agent can read and act on them reliably.
+- **Go backend:** Built the Go services on PostgreSQL, Redis and GraphQL behind the product catalog, Shopify sync through the Rye API and order flows, with Redis caching to keep browsing quick.
 - **Payments:** Shipped checkout with Stripe and Privy authentication, plus MixR Pay, a crypto checkout on embedded wallets that lets the agent pay on-chain.
-- **Fast search:** Kept browsing quick with Redis caching and PostgreSQL trigram search over a Shopify catalog synced through the Rye API.
 - **Delivery:** Owned deployment: Docker Compose on a VPS with CI/CD, plus webhook and cron-driven order and notification flows.
 
 ### Humanyse AI · Backend Engineer (Freelance)

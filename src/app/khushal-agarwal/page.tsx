@@ -61,16 +61,16 @@ export default function KhushalAgarwalPage() {
             <p>
               <strong className="text-text">Khushal Agarwal</strong> is a
               full-stack software engineer with 3+ years of experience building
-              enterprise, SaaS and AI products, with a focus on search and
-              real-time systems. This is his official developer portfolio and
-              engineer profile.
+              enterprise platforms and AI, SaaS and mobile products. This is his
+              official developer portfolio and engineer profile.
             </p>
             <p>
-              The portfolio highlights work at Kreeda Labs (AI search,
-              generative-AI tools, an AI data marketplace), MixR, and freelance
-              client projects for Hench Solutions (BillBook, IAMS, Mera Coach,
-              Abvela) and Vyloo, spanning AI platforms, social commerce and
-              agents, billing and insurance tools, and pharmacy operations.
+              The portfolio highlights work at Kreeda Labs (an AI material
+              library, generative-AI tools, an AI data marketplace), MixR, and
+              freelance client projects for Hench Solutions (BillBook, IAMS,
+              Mera Coach, Abvela) and Vyloo, spanning AI platforms, social
+              commerce and agents, billing and insurance tools, and pharmacy
+              operations.
             </p>
           </div>
         </section>

@@ -6,12 +6,12 @@ export const site = {
   name: "Khushal Agarwal | Full-Stack Software Engineer",
   url: "https://www.khushalagarwal.dev",
   /** Bump when page content changes; feeds sitemap lastmod and JSON-LD dateModified. */
-  lastUpdated: "2026-12-19",
+  lastUpdated: "2026-12-26",
 
   author: {
     name: "Khushal Agarwal",
     title: "Full-Stack Software Engineer",
-    subtitle: "TypeScript · Go · Search · AI",
+    subtitle: "TypeScript · React · Go · AI",
     location: "Pune, Maharashtra",
     phone: "+91 9557429766",
     avatar: "/images/profile/github-profile.png",
@@ -52,7 +52,7 @@ export const site = {
 
 export const seo = {
   metaDescription:
-    "Portfolio of Khushal Agarwal, a full-stack software engineer in Pune, India working on search, real-time systems and AI. Open to full-time, contract and freelance work.",
+    "Portfolio of Khushal Agarwal, a full-stack software engineer in Pune, India building AI, SaaS and mobile products. Open to full-time, contract and freelance work.",
 
   homeMetaDescription:
     "Full-stack software engineer in Pune, India building enterprise, SaaS and AI products with React, Node.js and Go. Open to full-time, contract and freelance work.",
@@ -71,18 +71,18 @@ export const personAlternateNames = [
 export const hero = {
   status: "Open to full-time, contract and freelance work",
   blurb:
-    "I build enterprise, SaaS and AI products, focused on search and real-time systems, with React, Node.js and Go.",
+    "I build AI, SaaS and mobile products end to end, from the database to the screen, with React, Node.js and Go.",
 };
 
 export const summary = {
   paragraphs: [
-    "I'm a full-stack software engineer with 3+ years of experience shipping enterprise platforms, SaaS and AI products, with a focus on search and real-time systems. I work end to end: React, Next.js and React Native on the front, Node.js, Go and .NET on the back, and smart contracts and LLM integrations wherever a product needs them.",
+    "I'm a full-stack software engineer with 3+ years of experience shipping enterprise platforms and AI, SaaS and mobile products. I work end to end: React, Next.js and React Native on the front, Node.js, Go and .NET on the back, and smart contracts and LLM integrations wherever a product needs them.",
     "I'm open to full-time roles, contracts and freelance projects, onsite in India or remote worldwide. If you have something interesting to build, I'd like to hear about it.",
   ],
   facts: [
     { label: "Based in", value: "Pune, India" },
     { label: "Right now", value: "Software Engineer III at Kreeda Labs" },
-    { label: "Focus", value: "Search, real-time systems and AI products" },
+    { label: "Focus", value: "AI, SaaS and mobile products" },
     {
       label: "Open to",
       value: "Full-time roles, contracts and freelance projects",
@@ -207,16 +207,12 @@ export const workExperience: WorkExperience[] = [
       "Owning features end to end on AI, Web3 and mobile products, from API and data design to production releases.",
     bullets: [
       {
-        lead: "AI material search",
-        text: "Delivered a digital material library for a global luxury fashion enterprise, combining PostgreSQL full-text search, pgvector and AI query-intent parsing for text and image search, with configurable relevance ranking and faceted filters.",
-      },
-      {
-        lead: "Search quality",
-        text: "Built a regression evaluation workflow covering about 500 trial queries, with automated retrieval, grading and reporting to check ranking changes against real design-team searches.",
-      },
-      {
         lead: "Generative design",
         text: "Owned a multi-stage collection builder from moodboards to design sheets: React UI, session APIs, credit-gated AI generation, per-build cost tracking and async SVG vectorization.",
+      },
+      {
+        lead: "AI material library",
+        text: "Delivered a digital material library for a global luxury fashion enterprise, where design teams find materials by text or image. Built with PostgreSQL, pgvector and AI query parsing, and tested with about 500 trial queries.",
       },
       {
         lead: "Collaboration",
@@ -273,20 +269,16 @@ export const workExperience: WorkExperience[] = [
       "Backend and AI engineer on a community-first shopping marketplace, shipping the Go services and an agent that finds and buys products for users.",
     bullets: [
       {
-        lead: "Go backend",
-        text: "Built the Go services on PostgreSQL, Redis and GraphQL behind search, catalog sync and order flows.",
-      },
-      {
         lead: "AI shopping agent",
         text: "Built an agent on the Vercel AI SDK and OpenAI that finds products across stores and completes the purchase, and reshaped the APIs so the agent can read and act on them reliably.",
       },
       {
-        lead: "Payments",
-        text: "Shipped checkout with Stripe and Privy authentication, plus MixR Pay, a crypto checkout on embedded wallets that lets the agent pay on-chain.",
+        lead: "Go backend",
+        text: "Built the Go services on PostgreSQL, Redis and GraphQL behind the product catalog, Shopify sync through the Rye API and order flows, with Redis caching to keep browsing quick.",
       },
       {
-        lead: "Fast search",
-        text: "Kept browsing quick with Redis caching and PostgreSQL trigram search over a Shopify catalog synced through the Rye API.",
+        lead: "Payments",
+        text: "Shipped checkout with Stripe and Privy authentication, plus MixR Pay, a crypto checkout on embedded wallets that lets the agent pay on-chain.",
       },
       {
         lead: "Delivery",
@@ -572,14 +564,14 @@ export const projects: PortfolioProject[] = [
     kind: "AI shopping marketplace",
     role: "Full-stack developer, full-time (Mar 2024 - Aug 2024)",
     highlights: [
-      "Go services on PostgreSQL, Redis and GraphQL behind search, catalog sync and order flows.",
+      "Go services on PostgreSQL, Redis and GraphQL behind the catalog and order flows.",
       "Agent-friendly APIs so the AI shopping agent can read and act on them reliably.",
       "MixR Pay, a crypto checkout on Privy embedded wallets that lets the agent pay on-chain.",
-      "Shopify catalog sync through the Rye API, with Redis caching and PostgreSQL trigram search.",
+      "Shopify catalog sync through the Rye API, with Redis caching to keep browsing quick.",
       "Docker Compose deployments with CI/CD on a VPS.",
     ],
     summary: "An AI agent that finds and buys products across stores.",
-    des: "MixR is a community-first marketplace where an AI agent finds products across stores and checks out for you. I built the Go, PostgreSQL, Redis and GraphQL backend, the agent-friendly APIs, MixR Pay on Privy wallets, Shopify sync through Rye, trigram search and Docker Compose deployments with CI/CD.",
+    des: "MixR is a community-first marketplace where an AI agent finds products across stores and checks out for you. I built the Go, PostgreSQL, Redis and GraphQL backend, the agent-friendly APIs, MixR Pay on Privy wallets, Shopify sync through Rye and Docker Compose deployments with CI/CD.",
     img: "/images/projects/mixr.jpg",
     tech: [
       "nextjs",
