@@ -57,6 +57,12 @@ const nextConfig: NextConfig = {
     turbopackRustReactCompiler: true,
     agentUpgrade: "security",
   },
+  async redirects() {
+    // Retired case study that search engines already know about.
+    return [
+      { source: "/projects/mixr", destination: "/#projects", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

@@ -6,7 +6,7 @@ export const site = {
   name: "Khushal Agarwal | Full-Stack Software Engineer",
   url: "https://www.khushalagarwal.dev",
   /** Bump when page content changes; feeds sitemap lastmod and JSON-LD dateModified. */
-  lastUpdated: "2026-12-26",
+  lastUpdated: "2027-01-02",
 
   author: {
     name: "Khushal Agarwal",
@@ -556,35 +556,6 @@ export const projects: PortfolioProject[] = [
     img: "/images/projects/capsule-cloud-dashboard.jpg",
     tech: ["nextjs", "typescript", "tailwind", "reactquery", "mongodb", "aws"],
     siteLink: "https://capsule.vyloo.in/signin",
-  },
-  {
-    id: 6,
-    title: "MixR",
-    slug: "mixr",
-    kind: "AI shopping marketplace",
-    role: "Full-stack developer, full-time (Mar 2024 - Aug 2024)",
-    highlights: [
-      "Go services on PostgreSQL, Redis and GraphQL behind the catalog and order flows.",
-      "Agent-friendly APIs so the AI shopping agent can read and act on them reliably.",
-      "MixR Pay, a crypto checkout on Privy embedded wallets that lets the agent pay on-chain.",
-      "Shopify catalog sync through the Rye API, with Redis caching to keep browsing quick.",
-      "Docker Compose deployments with CI/CD on a VPS.",
-    ],
-    summary: "An AI agent that finds and buys products across stores.",
-    des: "MixR is a community-first marketplace where an AI agent finds products across stores and checks out for you. I built the Go, PostgreSQL, Redis and GraphQL backend, the agent-friendly APIs, MixR Pay on Privy wallets, Shopify sync through Rye and Docker Compose deployments with CI/CD.",
-    img: "/images/projects/mixr.jpg",
-    tech: [
-      "nextjs",
-      "typescript",
-      "go",
-      "postgresql",
-      "redis",
-      "graphql",
-      "openai",
-      "privy",
-      "stripe",
-      "docker",
-    ],
   },
   {
     id: 7,
